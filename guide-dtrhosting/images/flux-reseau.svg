@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<defs><style>
+.t{font:700 28px Arial;fill:#14213d}.h{font:700 19px Arial;fill:#14213d}.p{font:15px Arial;fill:#334155}
+.b{fill:#eaf2ff;stroke:#3973c6;stroke-width:2;rx:14}.g{fill:#e9f8ef;stroke:#32945b;stroke-width:2;rx:14}
+.l{stroke:#526174;stroke-width:3;fill:none;marker-end:url(#a)}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#526174"/></marker></defs>
+<rect width="1200" height="560" fill="#f8fafc"/>
+<text x="55" y="60" class="t">Flux DNS, HTTP et HTTPS</text>
+<rect x="60" y="150" width="220" height="110" class="b"/>
+<text x="170" y="190" text-anchor="middle" class="h">Nom de domaine</text><text x="170" y="220" text-anchor="middle" class="p">DNS A / AAAA</text>
+<path d="M280 205 H420" class="l"/>
+<rect x="420" y="150" width="260" height="110" class="b"/>
+<text x="550" y="190" text-anchor="middle" class="h">IP publique du VPS</text><text x="550" y="220" text-anchor="middle" class="p">Ports 80 et 443</text>
+<path d="M680 205 H820" class="l"/>
+<rect x="820" y="150" width="300" height="110" class="g"/>
+<text x="970" y="190" text-anchor="middle" class="h">Nginx</text><text x="970" y="220" text-anchor="middle" class="p">Reverse proxy / TLS</text>
+<path d="M970 260 V340 H820 V390" class="l"/>
+<rect x="660" y="390" width="320" height="100" class="b"/>
+<text x="820" y="430" text-anchor="middle" class="h">Frontend + API</text><text x="820" y="460" text-anchor="middle" class="p">Réseau Docker privé</text>
+<text x="60" y="360" class="p">Le DNS fait pointer le domaine vers l'IP.</text>
+<text x="60" y="390" class="p">Le certificat TLS permet le chiffrement HTTPS.</text>
+<text x="60" y="420" class="p">Nginx distribue ensuite les requêtes.</text>
+</svg>

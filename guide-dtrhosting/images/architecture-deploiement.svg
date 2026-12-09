@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <style>
+    .title{font:700 30px Arial;fill:#14213d}.sub{font:16px Arial;fill:#526174}
+    .h{font:700 20px Arial;fill:#14213d}.p{font:15px Arial;fill:#334155}
+    .small{font:13px Arial;fill:#475569}.box{fill:#fff;stroke:#94a3b8;stroke-width:2;rx:16}
+    .blue{fill:#eaf2ff;stroke:#3973c6;stroke-width:2;rx:16}
+    .green{fill:#e9f8ef;stroke:#32945b;stroke-width:2;rx:16}
+    .dark{fill:#14213d}.line{stroke:#526174;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526174"/></marker>
+</defs>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<text x="60" y="65" class="title">Architecture de déploiement sur un VPS DTR Hosting</text>
+<text x="60" y="95" class="sub">Exemple pédagogique : Docker Compose, reverse proxy, API et base de données privée</text>
+<rect x="450" y="130" width="300" height="75" class="dark" rx="16"/>
+<text x="600" y="162" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="white">Internet / Navigateur</text>
+<text x="600" y="185" text-anchor="middle" font-family="Arial" font-size="14" fill="#dbeafe">HTTPS · Port 443</text>
+<path d="M600 205 V260" class="line"/>
+<rect x="350" y="260" width="500" height="90" class="blue"/>
+<text x="600" y="296" text-anchor="middle" class="h">VPS Linux</text>
+<text x="600" y="324" text-anchor="middle" class="p">Nginx — reverse proxy · terminaison TLS</text>
+<path d="M470 350 V405 H285 V455" class="line"/>
+<path d="M730 350 V405 H915 V455" class="line"/>
+<rect x="95" y="455" width="380" height="110" class="blue"/>
+<text x="285" y="492" text-anchor="middle" class="h">Frontend</text>
+<text x="285" y="522" text-anchor="middle" class="p">React / Next.js / Vite</text>
+<text x="285" y="545" text-anchor="middle" class="small">Service Docker interne</text>
+<rect x="725" y="455" width="380" height="110" class="blue"/>
+<text x="915" y="492" text-anchor="middle" class="h">Backend API</text>
+<text x="915" y="522" text-anchor="middle" class="p">Node.js / Express</text>
+<text x="915" y="545" text-anchor="middle" class="small">Service Docker interne</text>
+<path d="M915 565 V620" class="line"/>
+<rect x="725" y="620" width="380" height="95" class="green"/>
+<text x="915" y="658" text-anchor="middle" class="h">PostgreSQL</text>
+<text x="915" y="686" text-anchor="middle" class="p">Réseau privé · volume persistant</text>
+<text x="95" y="640" class="small">Les ports des services applicatifs</text>
+<text x="95" y="662" class="small">ne sont pas publiés directement.</text>
+<text x="95" y="684" class="small">Seuls 80/443 sont exposés au public.</text>
+</svg>
